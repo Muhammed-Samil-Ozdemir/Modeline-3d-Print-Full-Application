@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Modeline.Business/Modeline.Business.csproj" />
+  <Project Path="Modeline.DataAccess/Modeline.DataAccess.csproj" />
+  <Project Path="Modeline.Entity/Modeline.Entity.csproj" />
+  <Project Path="Modeline.Presentation/Modeline.Presentation.csproj" Id="2360cac7-2e1b-44db-84c1-6973f376e4a2" />
+</Solution>
