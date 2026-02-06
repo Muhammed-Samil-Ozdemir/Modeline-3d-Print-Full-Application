@@ -1,51 +1,69 @@
-# Modeline-3d-Print-Full-Application
-Layered .NET application designed for real-world 3D printing operations.
-This project was developed to be actively used in a production environment rather than being just a simple practice project. It provides a structured and maintainable system for managing records through a clean layered architecture.
+# Modeline — 3D Print Full Application
 
-Built with .NET, SQL Server, EF Core, and Minimal API, the application follows an N-Tier (Layered) architecture separating Entity, Data, Business, and API layers to ensure scalability, maintainability, and clean code organization.
+![.NET](https://img.shields.io/badge/.NET-Application-512BD4?logo=dotnet)
+![C#](https://img.shields.io/badge/C%23-Backend-239120?logo=csharp)
+![SQL Server](https://img.shields.io/badge/Database-SQL%20Server-CC2927?logo=microsoftsqlserver)
+![EF Core](https://img.shields.io/badge/ORM-Entity%20Framework%20Core-5C2D91)
+![Architecture](https://img.shields.io/badge/Architecture-Layered%20(N--Tier)-0A0A0A)
 
-Features
+---
 
-Full CRUD operations
+## Overview
 
-Layered (N-Tier) architecture
+**Modeline** is a layered .NET application designed for **real-world 3D printing operations**.  
+Unlike simple practice projects, this system was developed to be actively used in a production environment.
 
-Entity / Data / Business / API separation
+It provides a **structured, scalable, and maintainable** solution for managing operational records using a clean layered architecture.
 
-SQL Server database integration
+Built with **.NET, SQL Server, EF Core, and Minimal API**, the project follows an **N-Tier (Layered) Architecture** separating Entity, Data, Business, and API layers to ensure clean code organization and long-term maintainability.
 
-EF Core ORM usage
+---
 
-Minimal API backend
+## Features
 
-Designed for real-world 3D printing workflow
+- Full CRUD operations  
+- Layered (N-Tier) architecture  
+- Clean Entity / Data / Business / API separation  
+- SQL Server database integration  
+- Entity Framework Core (ORM)  
+- Minimal API backend  
+- Designed for real-world 3D printing workflow  
+- Clean, modular, and maintainable structure  
 
-Clean and maintainable project structure
+---
 
-Architecture
+## Architecture
 
-This project follows a Layered Architecture:
+This project follows a **Layered Architecture**:
 
-Entity Layer → Core data models
+- **Entity Layer** → Core domain models  
+- **Data Layer** → Database operations & EF Core  
+- **Business Layer** → Application logic & rules  
+- **API Layer** → Minimal API endpoints  
 
-Data Layer → Database and EF Core operations
+This structure ensures:
 
-Business Layer → Application logic
+- Separation of concerns  
+- Easier maintenance  
+- Scalability  
+- Clean architecture discipline  
 
-API Layer → Minimal API endpoints
+---
 
-This structure ensures separation of concerns, easier maintenance, and scalability.
+## Tech Stack
 
-Tech Stack
+- **.NET**
+- **C#**
+- **SQL Server**
+- **Entity Framework Core**
+- **Minimal API**
+- **Layered Architecture (N-Tier)**
 
-.NET
+---
 
-C#
+## Project Purpose
 
-SQL Server
+Modeline was built to be **used in an actual 3D printing workflow**, not just as a learning project.  
+The focus is on **real usability, clean architecture, and maintainability** in a production-style environment.
 
-Entity Framework Core
-
-Minimal API
-
-Layered Architecture (N-Tier)
+---
